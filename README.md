@@ -34,6 +34,9 @@
 <a href="https://industrial-rag-mcp.onrender.com/">
   <img src="https://img.shields.io/badge/🧠_Industrial_RAG_MCP-Live_Demo-D4AF37?style=for-the-badge" alt="Industrial RAG MCP Live Demo" />
 </a>
+<a href="https://monkledger.vercel.app/">
+  <img src="https://img.shields.io/badge/📒_MonkLedger-Live_PWA-A94D28?style=for-the-badge" alt="MonkLedger Live" />
+</a>
 </p>
 
 </div>
@@ -49,6 +52,7 @@
 | 🎯 **OfferSniper AI** | Instant JD-to-resume gap analyzer, interview drills & concise outreach notes | Python, FastAPI, Web UI | 🛠️ In build · ☁️ Cloud web app |
 | 🧾 **QuickBill UPI** | 5-second GST/freelance invoices, dynamic UPI QR links & WhatsApp PDF sharing | Offline PWA, Play Store TWA | 🛠️ In build · 📱 Mobile-first |
 | 🧠 **[Industrial RAG + MCP](https://github.com/radagastroigi/industrial-rag-mcp)** | Hybrid BM25 + Vector RRF search over industrial manuals exposed via Stateless MCP (`2026-07-28`) ([Live Demo](https://industrial-rag-mcp.onrender.com/)) | Python, FastAPI, BM25, NumPy, Docker, GitHub Actions | ✅ Live on Render · 🟢 CI/CD |
+| **[MonkLedger](https://monkledger.vercel.app/)** | Zero-hallucination family finance & wealth OS: deterministic `.xls`/`.pdf` bank statement parsing, salary-cycle budgeting, human-in-the-loop Excel reconciliation, and DPDP-aligned in-memory PII stripping. | Python (FastAPI), React + TypeScript, SQLite/PostgreSQL, Vercel | **Live PWA** *(Private Repo)* |
 ---
 
 ### 🏢 Industrial Experience
